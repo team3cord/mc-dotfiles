@@ -15,6 +15,7 @@
 * nvim: `ln -s ~/bin/mc-dotfiles/.config/nvim ~/.config/nvim`
 * vim plugin mngr: vim-plug => mkdir ~/.vim/autoload/ => download vim-plug => vim any file run :PlugInstall => reload vim  
 * git: `ln -s ~/bin/mc-dotfiles/gitignore/gitignore_global ~/.gitignore_global` then `git config --global core.excludesFile ~/.gitignore_global`
+* npm: `ln -s ~/bin/mc-dotfiles/npm/npmrc ~/.npmrc` (global installs go to `~/.local`, no sudo)
 * KEYCHRON: config/mc_keychron.json
 
 **Prompt:** `host.user[path] $: (branch *+%$<>)$` using git's built-in `__git_ps1` (no install needed).
