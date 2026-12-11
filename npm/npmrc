@@ -1,0 +1,3 @@
+# npm user config, symlinked to ~/.npmrc
+# global installs (npm i -g) go to ~/.local, no sudo needed; ~/.local/bin is on PATH via bash/bashrc
+prefix=${HOME}/.local

@@ -6,6 +6,7 @@ export PATH=~/bin:$PATH
 export PATH=~/bin/mc-dotfiles/bash:$PATH
 export PATH=~/bin/mc-dotfiles/py:$PATH
 export PATH=/opt/homebrew/bin:$PATH
+export PATH=~/.local/bin:$PATH   # npm -g (npm/npmrc prefix), pipx, etc.
 export BASH_SILENCE_DEPRECATION_WARNING=1  
 
 #-------------------------------------------------------------

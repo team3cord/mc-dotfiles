@@ -10,6 +10,7 @@
 * vim plugin mngr: vim-plug => mkdir ~/.vim/autoload/ => download vim-plug => vim any file run :PlugInstall => reload vim  
 * iterm2: config/MC_NORD  
 * git config --global core.excludesFile ~/.gitignore_global
+* npm: `ln -s ~/bin/mc-dotfiles/npm/npmrc ~/.npmrc` (global installs go to `~/.local`, no sudo)
 * KEYCHRON: config/mc_keychron.json
 
 ---  
