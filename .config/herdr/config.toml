@@ -2,3 +2,6 @@ onboarding = false
 
 [ui]
 prompt_new_workspace_name = true
+
+[keys]
+switch_workspace = "prefix+shift+1..9"
